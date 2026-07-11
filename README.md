@@ -1,3 +1,5 @@
+install ollama in your system 
+
 # one-time setup
 ollama pull llama3.2
 
